@@ -67,7 +67,7 @@ Rebuilding a driver removes its signature: sign again after each build. On the P
 reports the chain as untrusted (the certificate isn't in the machine root store). That doesn't matter on the
 phone, which runs in test-signing mode.
 
-## Install (on the phone, over telnet)
+## Install (on the phone, over SSH)
 
 Copy the files to `C:\Data\USERS\Public\Documents` (shared Documents folder).
 
@@ -113,7 +113,7 @@ values are still guesses (see [Open points](#open-points)). Record the real sequ
 wp81debug.exe etw {0B6F5E42-1C3D-4D2B-9C8E-5A7D21F0C3A1} > C:\Data\USERS\Public\Documents\avs_photo.txt
 ```
 
-then, in another telnet session:
+then, in another SSH session:
 
 1. a normal photo with the Camera app (or `wp81camdump -o x.jpg`);
 2. a raw capture with `wp81camdump -r` (ideal raw path, still mode);
